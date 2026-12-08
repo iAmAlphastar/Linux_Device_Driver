@@ -1,0 +1,24 @@
+Rohan Satyamurthy
+Pune, Maharashtra, India
+rohan.satyamurthy@gmail.com | +91-8087687044
+
+Subject: Application for Embedded Software Engineer Position
+
+Dear Hiring Manager,
+
+I am writing to express my interest in the Embedded Software Engineer position. With over five years of experience in software development, systems programming, and Linux-based environments, I have developed a strong foundation in C/C++, embedded systems, performance optimization, and low-level software development. My recent work involving kernel modules, hardware interaction, and embedded Linux platforms has further strengthened my passion for embedded engineering.
+
+Currently, I work as a Senior Software Engineer at Neurealm (formerly GS Lab) on the Avaya account, where I contribute to the development of enterprise communication solutions and embedded software components. My responsibilities include working with Linux kernel modules, loading and modifying modules for debugging and validation purposes, analyzing hardware-software interactions, troubleshooting system-level issues, and supporting performance optimization efforts. I have also gained exposure to device drivers, hardware pipelines, networking protocols, encryption technologies, and system reliability improvements for production deployments.
+
+One of my key contributions involved supporting kernel-level debugging activities by implementing module changes, applying test patches, validating functionality, and assisting in root-cause analysis of low-level system issues. These activities strengthened my understanding of Linux internals, module lifecycle management, memory considerations, and debugging techniques in complex software environments.
+
+My technical expertise includes C, C++, Linux, Shell scripting, GNU Assembly, and cross-platform development. Beyond my professional experience, I have actively pursued projects involving Linux kernel customization using Buildroot and Yocto, embedded systems utilizing I2C and serial communication protocols, and hardware-software integration. These projects have allowed me to develop practical experience with embedded Linux environments, board bring-up concepts, and resource-constrained systems.
+
+I am particularly drawn to opportunities that require a strong understanding of system internals and performance. At Neurealm, I contributed to optimization initiatives that improved server throughput by 25%, reinforcing my ability to identify bottlenecks, analyze system behavior, and deliver measurable performance improvements.
+
+I am excited about the opportunity to contribute my experience in Linux systems, kernel-level development, debugging, and embedded software engineering, Also Graphics development in your organization. I would welcome the opportunity to discuss how my skills and experiences can help deliver reliable, high-performance embedded solutions.
+
+Thank you for your time and consideration. I look forward to speaking with you.
+
+Sincerely,
+Rohan Satyamurthy
