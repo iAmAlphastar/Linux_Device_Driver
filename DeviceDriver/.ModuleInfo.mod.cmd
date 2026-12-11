@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/ModuleInfo.mod := printf '%s\n'   ModuleInfo.o | awk '!x[$$0]++ { print("/home/rohan/Desktop/DeviceDriver/"$$0) }' > /home/rohan/Desktop/DeviceDriver/ModuleInfo.mod

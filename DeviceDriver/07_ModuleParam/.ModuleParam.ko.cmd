@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/07_ModuleParam/ModuleParam.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/rohan/Desktop/DeviceDriver/07_ModuleParam/ModuleParam.ko /home/rohan/Desktop/DeviceDriver/07_ModuleParam/ModuleParam.o /home/rohan/Desktop/DeviceDriver/07_ModuleParam/ModuleParam.mod.o;  true

@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.mod := printf '%s\n'   SimpleModule.o | awk '!x[$$0]++ { print("/home/rohan/Desktop/DeviceDriver/01_SimpleModule/"$$0) }' > /home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.mod

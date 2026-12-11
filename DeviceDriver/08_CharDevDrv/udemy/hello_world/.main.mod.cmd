@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/08_CharDevDrv/udemy/hello_world/main.mod := printf '%s\n'   main.o | awk '!x[$$0]++ { print("/home/rohan/Desktop/DeviceDriver/08_CharDevDrv/udemy/hello_world/"$$0) }' > /home/rohan/Desktop/DeviceDriver/08_CharDevDrv/udemy/hello_world/main.mod

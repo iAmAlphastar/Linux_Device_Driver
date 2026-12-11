@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.ko /home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.o /home/rohan/Desktop/DeviceDriver/01_SimpleModule/SimpleModule.mod.o;  true

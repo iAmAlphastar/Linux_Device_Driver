@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.mod := printf '%s\n'   CharDevDrv.o | awk '!x[$$0]++ { print("/home/rohan/Desktop/DeviceDriver/08_CharDevDrv/"$$0) }' > /home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.mod

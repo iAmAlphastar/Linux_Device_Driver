@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/01_SimpleModule/Module.symvers :=  sed 's/ko$$/o/'  /home/rohan/Desktop/DeviceDriver/01_SimpleModule/modules.order | scripts/mod/modpost -m -a     -o /home/rohan/Desktop/DeviceDriver/01_SimpleModule/Module.symvers -n -e -i Module.symvers -T - 

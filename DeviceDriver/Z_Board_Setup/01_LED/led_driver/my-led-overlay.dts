@@ -1,0 +1,17 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    compatible = "brcm,bcm2711";
+
+    fragment@0 {
+        target-path = "/";
+        __overlay__ {
+            my_led_device {
+                compatible = "custom,gpio-led";
+                led-gpios = <&gpio 23 0>;  /* BCM 23, active high */
+                status = "okay";
+            };
+        };
+    };
+};

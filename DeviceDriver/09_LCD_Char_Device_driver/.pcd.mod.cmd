@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/09_LCD_Char_Device_driver/pcd.mod := printf '%s\n'   pcd.o | awk '!x[$$0]++ { print("/home/rohan/Desktop/DeviceDriver/09_LCD_Char_Device_driver/"$$0) }' > /home/rohan/Desktop/DeviceDriver/09_LCD_Char_Device_driver/pcd.mod

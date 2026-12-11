@@ -1,0 +1,1 @@
+cmd_/home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.ko /home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.o /home/rohan/Desktop/DeviceDriver/08_CharDevDrv/CharDevDrv.mod.o;  true
